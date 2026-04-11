@@ -1,8 +1,6 @@
-<img width="1920" height="1036" alt="Screenshot (302)" src="https://github.com/user-attachments/assets/2af09223-626c-4c9a-98fc-9cf4378c64d4" /># E-Classroom
+E-Classroom
 A Student-Teacher Portal built using HTML, CSS, Python and Django
-
 Class Manager is a Student-Teacher Portal where techers and student can sign up and teachers can add students in their class.
-
 Class Manager contains more features like:
 1. Teachers can add or edit their student's marks after adding them in the class.
 2. Teachers can also write notice which will be sent to all students in their class.
@@ -28,5 +26,6 @@ Class Manager contains more features like:
 <img width="1920" height="1032" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/a114af3d-6e53-4180-91b2-54f075cd788a" />
 <img width="1920" height="1015" alt="Screenshot (290)" src="https://github.com/user-attachments/assets/163c46ff-7a8b-45a9-bd11-8cb54d8f3586" />
 <img width="1920" height="1036" alt="Screenshot (302)" src="https://github.com/user-attachments/assets/25104b9d-064b-493f-95e2-5c28444a0eac" />
-![Uploading Screenshot (292).png…]()
+<img width="1920" height="1032" alt="Screenshot (292)" src="https://github.com/user-attachments/assets/020867f5-6c47-45c1-8507-89f0e72248cc" />
 <img width="1920" height="1022" alt="Screenshot (293)" src="https://github.com/user-attachments/assets/935f200c-476f-4481-8518-aa61e388f97d" />
+
