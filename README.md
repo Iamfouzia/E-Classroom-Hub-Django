@@ -20,8 +20,8 @@ Class Manager contains more features like:
 <img width="1920" height="1025" alt="Screenshot (279)" src="https://github.com/user-attachments/assets/49ff6c57-1695-4796-966f-31b6fecfb84c" />
 <img width="1920" height="1025" alt="Screenshot (280)" src="https://github.com/user-attachments/assets/1bfbbc68-7674-4e8d-900b-bfd8079dea2f" />
 <img width="1920" height="1029" alt="Screenshot (282)" src="https://github.com/user-attachments/assets/670841f7-6b86-4ceb-a8a2-3e16b4235fd2" />
-<img width="1920" height="1029" alt="Screenshot (282)" src="https://github.com/user-attachments/assets/5d4bef26-0705-413f-9033-f86835efa432" />
 <img width="1920" height="1025" alt="Screenshot (284)" src="https://github.com/user-attachments/assets/eeca3ebf-4476-446e-a184-c4934b50d83b" />
+<img width="1920" height="1029" alt="Screenshot (285)" src="https://github.com/user-attachments/assets/5a77c895-2961-48d4-8b4a-6c0a4fd0dcca" />
 <img width="1920" height="1029" alt="Screenshot (286)" src="https://github.com/user-attachments/assets/189ca7ea-619e-4e27-8d75-0d423ff85202" />
 <img width="1920" height="1025" alt="Screenshot (288)" src="https://github.com/user-attachments/assets/8f5057c9-0e28-495f-b942-b0ebf4274662" />
 <img width="1920" height="1032" alt="Screenshot (289)" src="https://github.com/user-attachments/assets/a114af3d-6e53-4180-91b2-54f075cd788a" />
